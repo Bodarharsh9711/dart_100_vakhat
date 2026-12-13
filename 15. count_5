@@ -1,0 +1,9 @@
+void main() {
+
+var numbers = [3, 6, 9];
+
+numbers.remove(6);
+
+print(numbers);
+
+}
