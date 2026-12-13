@@ -1,0 +1,7 @@
+void main() {
+
+String city = 'Rajkot';
+
+print(city.substring(0, 3));
+
+}
