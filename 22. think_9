@@ -1,0 +1,9 @@
+void main() {
+
+var user = {'name': 'Amit', 'age': 22};
+
+user['age'] = 23;
+
+print(user['age']);
+
+}
