@@ -1,0 +1,9 @@
+void main() {
+
+var items = ['Pen', 'Book', 'Bag'];
+
+items.insert(1, 'Pencil');
+
+print(items);
+
+}
