@@ -1,0 +1,9 @@
+void main() {
+
+var values = [4, 8, 12];
+
+values[0] = 20;
+
+print(values);
+
+}
