@@ -5,3 +5,5 @@ String? name;
 print(name ?? 'Guest');
 
 }
+
+# jo kai no male(name tarike) to default Guest print thai.
