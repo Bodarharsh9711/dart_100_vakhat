@@ -1,0 +1,13 @@
+void main() {
+
+int total = 0;
+
+for (var number in [2, 3, 4]) {
+
+total += number * 2;
+
+}
+
+print(total);
+
+}
