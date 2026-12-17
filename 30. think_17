@@ -1,0 +1,9 @@
+void main() {
+
+var numbers = [1, 2, 3];
+
+var result = numbers.map((n) => n * 3).toList();
+
+print(result);
+
+}
