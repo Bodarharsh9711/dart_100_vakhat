@@ -1,0 +1,7 @@
+void main() {
+
+String message = 'Dart is fun';
+
+print(message.contains('fun'));
+
+}
