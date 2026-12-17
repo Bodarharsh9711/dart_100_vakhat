@@ -1,0 +1,11 @@
+String welcome(String name, [String greeting = 'Hello']) {
+
+return '$greeting, $name';
+
+}
+
+void main() {
+
+print(welcome('Asha'));
+
+}
