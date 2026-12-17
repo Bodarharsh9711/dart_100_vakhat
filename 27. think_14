@@ -1,0 +1,7 @@
+void main() {
+
+var colors = ['Red', 'Blue', 'Green'];
+
+print(colors.last);
+
+}
