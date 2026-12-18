@@ -1,0 +1,12 @@
+void main(){
+
+  try{
+    int value = int.parse('abc');
+    print(value);
+  }
+  catch(e){
+    print('Invalis');
+  }
+    
+
+}
