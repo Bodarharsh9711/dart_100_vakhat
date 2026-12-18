@@ -1,0 +1,11 @@
+void main() {
+
+int? points;
+
+points ??= 50;
+
+print(points);
+
+}
+
+// is there is no any value inside variable than "??" is put given value in first variable.
