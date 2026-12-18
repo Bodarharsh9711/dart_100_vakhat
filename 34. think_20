@@ -1,0 +1,11 @@
+void main() {
+
+var numbers = [5, 10, 15, 20];
+
+var result = numbers.where((n) => n > 10).toList();
+
+print(result);
+
+}
+
+ 
