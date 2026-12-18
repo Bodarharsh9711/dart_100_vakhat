@@ -1,0 +1,10 @@
+int multiply({required int a, required int b}){
+    return a*b;
+}
+ 
+
+void main() {
+
+print(multiply(b:4,a:5));
+
+}
