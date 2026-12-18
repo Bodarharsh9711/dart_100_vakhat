@@ -1,0 +1,9 @@
+void main() {
+
+String data = 'red,blue,green';
+
+print(data.split(',').length);
+
+}
+
+// is this Easy if yes than you are little bit wrong!
