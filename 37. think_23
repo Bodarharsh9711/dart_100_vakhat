@@ -1,0 +1,7 @@
+void main() {
+
+int temperature = -18;
+
+print(temperature.abs());
+
+}
