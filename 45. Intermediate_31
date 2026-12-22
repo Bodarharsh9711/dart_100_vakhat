@@ -1,0 +1,7 @@
+void main() {
+
+Duration trip = Duration(hours: 49);
+
+print(trip.inHours);
+
+}
