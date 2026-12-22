@@ -1,0 +1,7 @@
+void main() {
+
+var numbers = List.generate(4, (index) => index * 3);
+
+print(numbers);
+
+}
