@@ -1,0 +1,7 @@
+void main() {
+
+String code = 'Dart';
+
+print(code.padLeft(6, '*'));
+
+}
