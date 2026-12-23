@@ -1,0 +1,7 @@
+void main() {
+
+var numbers = [10, 20, 30, 40, 50];
+
+print(numbers.skip(2).take(2).toList());
+
+}
