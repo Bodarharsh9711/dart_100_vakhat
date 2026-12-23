@@ -1,0 +1,7 @@
+void main() {
+
+double price = 12.34;
+
+print(price.ceil());
+
+}
